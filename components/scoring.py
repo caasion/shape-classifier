@@ -1,7 +1,7 @@
 from math import sqrt
 
-from resampling import dist, N
-from scaling_and_translation import SCALE_SIZE
+from components.resampling import dist, N
+from components.scaling_and_translation import SCALE_SIZE
 
 def normalize_direction(candidate, template):
     first_dist = dist(candidate[0], template[0])
