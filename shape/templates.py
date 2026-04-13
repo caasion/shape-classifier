@@ -18,12 +18,12 @@ def v_shape():
     points = []
     for i in range(5):
         x = i * 25
-        y = -i * 25
+        y = i * 25
         points.append((x, y))
-    points.append((125, -125))
+    points.append((125, 125))
     for i in range(5):
         x = (i + 5) * 25
-        y = -(4 - i) * 25 
+        y = (4 - i) * 25 
         points.append((x, y))
     return points
 
@@ -31,12 +31,12 @@ def caret_shape():
     points = []
     for i in range(5):
         x = i * 25
-        y = i * 25
+        y = -i * 25
         points.append((x, y))
-    points.append((125, 125))
+    points.append((125, -125))
     for i in range(5):
         x = (i + 5) * 25
-        y = (4 - i) * 25 
+        y = -(4 - i) * 25 
         points.append((x, y))
     return points
 
