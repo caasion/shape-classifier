@@ -1,6 +1,7 @@
 from shape import candidates as candidate_samples
 from shape import templates as shapes
-from test import build_template_library, collect_candidates, evaluate, pipeline, print_report
+from test import build_template_library, collect_candidates, evaluate, print_report
+from single import pipeline
 
 template_library = build_template_library()
 candidates = collect_candidates()
